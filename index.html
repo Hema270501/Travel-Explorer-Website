@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer - Discover Your Next Adventure</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="logo">
+                        <i class="fas fa-globe-americas"></i>
+                        <span>TravelExplorer</span>
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#famous-places">Famous Places</a></li>
+                        <li><a href="#weather">Weather</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                    <div class="search-bar">
+                        <input type="text" id="search-input" placeholder="Search destinations...">
+                        <button id="search-btn"><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Next Adventure</h1>
+            <p>Explore breathtaking destinations, famous landmarks, check accurate weather conditions, and plan your
+                perfect trip with ease.</p>
+            <button class="btn btn-primary" id="explore-btn">Start Exploring</button>
+        </div>
+        <div class="hero-image">
+            <div class="image-placeholder">
+                <i class="fas fa-mountain"></i>
+                <p>Travel Destination Image</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <div class="section-title">
+                <h2>Popular Destinations</h2>
+                <p>Discover amazing places around the world</p>
+            </div>
+            <div class="destination-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="beach">Beach</button>
+                <button class="filter-btn" data-filter="mountain">Mountain</button>
+                <button class="filter-btn" data-filter="city">City</button>
+                <button class="filter-btn" data-filter="historical">Historical</button>
+            </div>
+            <div class="destinations-grid" id="destinations-container">
+                <!-- Destinations will be loaded here by JavaScript -->
+                <div class="loading">Loading destinations...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Famous Places Section -->
+    <section id="famous-places" class="famous-places">
+        <div class="container">
+            <div class="section-title">
+                <h2>Explore Famous Places</h2>
+                <p>Discover top attractions in your chosen destination</p>
+            </div>
+            <div class="city-selector">
+                <select id="city-select">
+                    <option value="">Select a City</option>
+                    <option value="paris">Paris, France</option>
+                    <option value="rome">Rome, Italy</option>
+                    <option value="london">London, UK</option>
+                    <option value="newyork">New York, USA</option>
+                    <option value="tokyo">Tokyo, Japan</option>
+                    <option value="india">Delhi, India</option>
+                    <option value="dubai">Dubai, UAE</option>
+                    <option value="sydney">Sydney, Australia</option>
+                    <option value="barcelona">Barcelona, Spain</option>
+                </select>
+                <button id="explore-city-btn" class="btn btn-primary">Explore City</button>
+            </div>
+            <div class="famous-places-container" id="famous-places-container">
+                <div class="placeholder">
+                    <i class="fas fa-landmark"></i>
+                    <p>Select a city to explore its famous places</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weather Section -->
+    <section id="weather" class="weather">
+        <div class="container">
+            <div class="section-title">
+                <h2>Accurate Weather Forecast</h2>
+                <p>Get real-time weather information with 5-day forecast</p>
+            </div>
+            <div class="weather-search">
+                <input type="text" id="weather-input" placeholder="Enter city name...">
+                <button id="weather-btn" class="btn btn-primary">Check Weather</button>
+                <button id="current-location-btn" class="btn btn-secondary">
+                    <i class="fas fa-location-arrow"></i> Use My Location
+                </button>
+            </div>
+            <div class="weather-display" id="weather-display">
+                <div class="weather-placeholder">
+                    <i class="fas fa-cloud-sun"></i>
+                    <p>Enter a city name to check the accurate weather forecast</p>
+                </div>
+            </div>
+            <div class="weather-forecast" id="weather-forecast">
+                <!-- 5-day forecast will be loaded here with scroll buttons -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Travel Explorer</h2>
+                <p>Simplifying trip planning for travelers worldwide</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Ultimate Travel Companion</h3>
+                    <p>Travel Explorer is designed to make trip planning effortless and enjoyable. With our enhanced
+                        interface, you can explore destinations, discover famous places with detailed information, view
+                        stunning photos, and check accurate weather conditions all in one place.</p>
+                    <p>We integrate with multiple APIs for comprehensive travel information including famous landmarks
+                        and precise weather forecasts.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <h4>Discover Destinations</h4>
+                            <p>Explore curated destinations with detailed information</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-landmark"></i>
+                            <h4>Famous Places</h4>
+                            <p>Discover top attractions with photos and details</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-cloud-sun"></i>
+                            <h4>Accurate Weather</h4>
+                            <p>Real-time weather with 5-day forecast</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-globe-americas"></i>
+                        <span>TravelExplorer</span>
+                    </div>
+                    <p>Simplifying trip planning for travelers worldwide.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#famous-places">Famous Places</a></li>
+                        <li><a href="#weather">Weather</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Travel Explorer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="script.js"></script>
+</body>
+
+</html>

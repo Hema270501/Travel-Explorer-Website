@@ -1,0 +1,54 @@
+## Travel Explorer Website ##
+
+A responsive web application that simplifies trip planning by allowing users to **explore destinations, view photos, and check real-time weather**.  
+This project helps travelers plan their journeys independently, without needing a guide, saving both **time and money**.
+ 
+
+##  Features
+-  **Destination Search – Explore cities and tourist spots with ease  
+-  **Photo Gallery – High-quality images fetched from the Unsplash API  
+-  **Weather Forecast – Real-time weather and 5-day forecast via OpenWeatherMap API  
+-  **Famous Places – Detailed information about top attractions  
+-  **Responsive Design – Works seamlessly across devices  
+-  **User-Friendly – Simple, clean, and modern UI  
+
+
+##  Tech Stack
+- Frontend: HTML, CSS, JavaScript  
+- APIs Integrated:
+  - [Unsplash API](https://unsplash.com/developers) – Destination images  
+  - [OpenWeatherMap API](https://openweathermap.org/api) – Weather data  
+
+##  Open the project folder:
+
+-cd travel-explorer-website
+
+
+##  Add your API keys in script.js:
+
+const UNSPLASH_ACCESS_KEY = "YOUR_UNSPLASH_API_KEY";
+const OPENWEATHER_API_KEY = "YOUR_OPENWEATHER_API_KEY";
+
+
+##  Open index.html in your browser (or use Live Server in VSCode).
+
+
+-------
+
+
+project structure for Travel Explorer Website:
+
+travel-explorer-website/
+│
+├── index.html          # Main HTML file
+├── styles.css          # Stylesheet (UI/Responsive design)
+├── script.js           # JavaScript (APIs, dynamic content)
+│
+├── assets/             # (Optional) images, icons, logos
+│   ├── logo.png
+│   └── screenshots/
+│       ├── home.png
+│       ├── destinations.png
+│       └── weather.png
+│
+├── README.md           # Project documentation (for GitHub)
