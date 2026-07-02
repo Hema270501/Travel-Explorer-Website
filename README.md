@@ -18,4 +18,4 @@ I am a passionate and motivated front-end developer fresher, eager to build inte
 - Node.js
 - Advanced JavaScript concepts
 
-I'm actively looking for entry-level opportunities where I can contribute, learn, and grow as a developer. 
+I'm actively looking for entry-level opportunities where I can contribute, learn, and grow as a developer...
